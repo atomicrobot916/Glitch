@@ -1,0 +1,7 @@
+{
+  "name": "Glitch",
+  "description": "A sophisticated AI assistant named Glitch. Leverage the power of Gemini for chat, video and audio analysis, complex reasoning, image generation, and web-grounded search.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
